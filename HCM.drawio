@@ -1171,9 +1171,6 @@
         <mxCell id="aMUl98Ehtl2AQoam0De2-6" parent="aMUl98Ehtl2AQoam0De2-4" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7960c6;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="115" width="470" x="25" y="70" as="geometry" />
         </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-7" parent="aMUl98Ehtl2AQoam0De2-4" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#7960c6;strokeColor=#7960c6;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="75" width="5" x="26" y="90" as="geometry" />
-        </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-8" parent="aMUl98Ehtl2AQoam0De2-4" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=22;fontColor=#173553;fontStyle=1;spacing=0;" value="IDM · ciclo de identidades" vertex="1">
           <mxGeometry height="34" width="430" x="47" y="90" as="geometry" />
         </mxCell>
@@ -1182,9 +1179,6 @@
         </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-10" parent="aMUl98Ehtl2AQoam0De2-4" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3674c5;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="120" width="470" x="25" y="215" as="geometry" />
-        </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-11" parent="aMUl98Ehtl2AQoam0De2-4" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#3674c5;strokeColor=#3674c5;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="80" width="5" x="26" y="235" as="geometry" />
         </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-12" parent="aMUl98Ehtl2AQoam0De2-4" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=22;fontColor=#173553;fontStyle=1;spacing=0;" value="NAM · federación y SSO" vertex="1">
           <mxGeometry height="34" width="430" x="47" y="235" as="geometry" />
@@ -1222,9 +1216,6 @@
         <mxCell id="aMUl98Ehtl2AQoam0De2-23" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3674c5;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="310" width="600" x="1980" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-24" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#3674c5;strokeColor=#3674c5;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="270" width="5" x="1981" y="360" as="geometry" />
-        </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-25" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=22;fontColor=#173553;fontStyle=1;spacing=0;" value="Atracción · publicación de vacantes" vertex="1">
           <mxGeometry height="34" width="560" x="2002" y="360" as="geometry" />
         </mxCell>
@@ -1233,9 +1224,6 @@
         </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-27" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#faf7ff;strokeColor=#7960c6;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="160" width="600" x="1980" y="690" as="geometry" />
-        </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-28" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#7960c6;strokeColor=#7960c6;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="120" width="5" x="1981" y="710" as="geometry" />
         </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-29" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=22;fontColor=#173553;fontStyle=1;spacing=0;" value="Portal Compensar · candidato" vertex="1">
           <mxGeometry height="34" width="560" x="2002" y="710" as="geometry" />
@@ -1246,9 +1234,6 @@
         <mxCell id="aMUl98Ehtl2AQoam0De2-31" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#f7f3fc;strokeColor=#7960c6;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="150" width="700" x="1020" y="940" as="geometry" />
         </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-32" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#7960c6;strokeColor=#7960c6;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="110" width="5" x="1021" y="960" as="geometry" />
-        </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-33" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=22;fontColor=#173553;fontStyle=1;spacing=0;" value="Integración · patrón por cada flujo" vertex="1">
           <mxGeometry height="34" width="660" x="1042" y="960" as="geometry" />
         </mxCell>
@@ -1257,9 +1242,6 @@
         </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-35" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3674c5;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="220" width="600" x="1980" y="940" as="geometry" />
-        </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-36" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#3674c5;strokeColor=#3674c5;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="180" width="5" x="1981" y="960" as="geometry" />
         </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-37" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=22;fontColor=#173553;fontStyle=1;spacing=0;" value="Exchange · notificaciones salientes" vertex="1">
           <mxGeometry height="34" width="560" x="2002" y="960" as="geometry" />
@@ -1279,9 +1261,6 @@
         <mxCell id="aMUl98Ehtl2AQoam0De2-42" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#f2fbfa;strokeColor=#168b8b;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="310" width="650" x="220" y="1250" as="geometry" />
         </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-43" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#168b8b;strokeColor=#168b8b;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="270" width="5" x="221" y="1270" as="geometry" />
-        </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-44" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=22;fontColor=#173553;fontStyle=1;spacing=0;" value="Kactus · nómina y fuente hacia IDM" vertex="1">
           <mxGeometry height="34" width="610" x="242" y="1270" as="geometry" />
         </mxCell>
@@ -1290,9 +1269,6 @@
         </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-46" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3674c5;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="310" width="700" x="1020" y="1250" as="geometry" />
-        </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-47" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#3674c5;strokeColor=#3674c5;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="270" width="5" x="1021" y="1270" as="geometry" />
         </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-48" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=22;fontColor=#173553;fontStyle=1;spacing=0;" value="Otros intercambios del inventario" vertex="1">
           <mxGeometry height="34" width="660" x="1042" y="1270" as="geometry" />
@@ -1303,9 +1279,6 @@
         <mxCell id="aMUl98Ehtl2AQoam0De2-50" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#faf7ff;strokeColor=#7960c6;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="250" width="600" x="1980" y="1310" as="geometry" />
         </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-51" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#7960c6;strokeColor=#7960c6;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="210" width="5" x="1981" y="1330" as="geometry" />
-        </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-52" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=22;fontColor=#173553;fontStyle=1;spacing=0;" value="ParC / WhatsApp" vertex="1">
           <mxGeometry height="34" width="560" x="2002" y="1330" as="geometry" />
         </mxCell>
@@ -1314,9 +1287,6 @@
         </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-54" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#fffaf1;strokeColor=#b57b14;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="260" width="650" x="220" y="1650" as="geometry" />
-        </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-55" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#b57b14;strokeColor=#b57b14;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="220" width="5" x="221" y="1670" as="geometry" />
         </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-56" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=22;fontColor=#173553;fontStyle=1;spacing=0;" value="SAP · maestro de centros de costo" vertex="1">
           <mxGeometry height="34" width="610" x="242" y="1670" as="geometry" />
@@ -1327,9 +1297,6 @@
         <mxCell id="aMUl98Ehtl2AQoam0De2-58" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#f6f8fa;strokeColor=#566c83;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="260" width="700" x="1020" y="1650" as="geometry" />
         </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-59" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#566c83;strokeColor=#566c83;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="220" width="5" x="1021" y="1670" as="geometry" />
-        </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-60" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=22;fontColor=#173553;fontStyle=1;spacing=0;" value="Ecosistema relacionado · alcance por confirmar" vertex="1">
           <mxGeometry height="34" width="660" x="1042" y="1670" as="geometry" />
         </mxCell>
@@ -1338,9 +1305,6 @@
         </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-62" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3674c5;strokeWidth=1.5;" value="" vertex="1">
           <mxGeometry height="260" width="600" x="1980" y="1650" as="geometry" />
-        </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-63" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#3674c5;strokeColor=#3674c5;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="220" width="5" x="1981" y="1670" as="geometry" />
         </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-64" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=22;fontColor=#173553;fontStyle=1;spacing=0;" value="Analítica corporativa" vertex="1">
           <mxGeometry height="34" width="560" x="2002" y="1670" as="geometry" />
@@ -1453,9 +1417,6 @@
         <mxCell id="aMUl98Ehtl2AQoam0De2-86" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=16;fontColor=#3674c5;fontStyle=0;spacing=0;" value="Datos → BI&lt;br&gt;Diseño pendiente" vertex="1">
           <mxGeometry height="52" width="145" x="1825" y="1700" as="geometry" />
         </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-87" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#fffaf1;strokeColor=#e5c891;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="220" width="2360" x="220" y="1970" as="geometry" />
-        </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-88" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=22;fontColor=#b57b14;fontStyle=1;spacing=0;" value="Decisiones y entregables pendientes" vertex="1">
           <mxGeometry height="34" width="2290" x="245" y="1988" as="geometry" />
         </mxCell>
@@ -1467,9 +1428,6 @@
         </mxCell>
         <mxCell id="aMUl98Ehtl2AQoam0De2-91" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=17;fontColor=#173553;fontStyle=0;spacing=0;" value="Parse: definir canal y alcance antes del desarrollo.&lt;br&gt;Portales: contactos y sesiones de integración.&lt;br&gt;Correo: configurar buzón y definir rebotes.&lt;br&gt;Conciliar total declarado de 14 con la matriz anterior." vertex="1">
           <mxGeometry height="124" width="730" x="1820" y="2035" as="geometry" />
-        </mxCell>
-        <mxCell id="aMUl98Ehtl2AQoam0De2-92" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=16;fontColor=#566c83;fontStyle=0;spacing=0;" value="CONVENCIONES  ·  Continua: flujo acordado; implementación / pruebas pendientes.   Discontinua: alternativa o intercambio por validar.&lt;br&gt;Ámbar: decisión o dependencia pendiente.   Gris: contexto sin interfaz confirmada.   El mapa no certifica endpoints habilitados ni integración productiva." vertex="1">
-          <mxGeometry height="58" width="2330" x="220" y="2225" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
